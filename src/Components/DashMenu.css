@@ -1,0 +1,759 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+#closeOpen {
+    padding: 10px;
+    background-color: black;
+    color: white;
+    /* width: 260px; */
+    width: 230px;
+    max-width: 230px;
+    line-height: 47px;
+     animation: openWidth 0.5s ease-in;
+
+    /* transition: 1.3s; */
+}
+
+ @keyframes openWidth {
+      from {
+        width: 0;
+      }
+      to {
+        width: 100%;
+      }
+    }
+
+#menuBar {
+    position: relative;
+    /* left: 230px; */
+    left: 130px;
+    background: none;  
+    border: none;
+}
+
+#imgMenuBar {
+    height: 30px;
+}
+#imgMenuBar:hover {
+    /* height: 30px; */
+   background-color: white;
+   color: black;
+   content: url("./Images/menuBarBlack.png");
+   height: 30px;
+}
+
+
+#searchInpBut {
+    display: flex;
+    width: 170px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+    /* left: 30px; */
+        left: 20px;
+}
+
+.search-input {
+    flex: -1;
+    padding: 5px;
+    border: none;
+    outline: none;
+    background: none;
+    color: white;
+    padding-left: 40px;
+   
+}
+
+.search-button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    outline: none;
+    position: relative;
+    right: 205px;
+}
+
+#imgSearchIcon {
+    height: 20px;
+}
+
+#imgDashBoard {
+    height: 20px;
+}
+
+#imgDashBoard:hover {
+    background-color: white;
+    color: black;
+   content: url("./Images/dashBlack.png");
+   height: 20px;
+}
+
+#imgUser {
+    height: 25px;
+}
+
+#imgUser:hover {
+   background-color: white;
+    color: black;
+   content: url("./Images/userBlack.jpg");
+   height: 25px;
+}
+
+#imgMessage {
+    height: 25px;
+    background: transparent;
+}
+
+#imgMessage:hover {
+     background-color: white;
+    color: black;
+   content: url("./Images/messageBlack.png");
+   height: 25px;
+}
+
+#imgAnalytics {
+    height: 20px;
+}
+
+#imgAnalytics:hover {
+ background-color: white;
+    color: black;
+   content: url("./Images/pieChartBlack.png");
+   height: 20px;
+}
+
+#imgOrder {
+    height: 20px;
+}
+
+#imgOrder:hover {
+   background-color: white;
+    color: black;
+   content: url("./Images/cartBlack.jpg");
+   height: 25px;
+}
+
+#imgSaved {
+    height: 20px;
+}
+
+#imgSaved:hover {
+   background-color: white;
+    color: black;
+   content: url("./Images/savedBlack.png");
+   height: 20px;
+}
+
+#imgSetting {
+    height: 20px;
+}
+
+#imgSetting:hover {
+  background-color: white;
+    color: black;
+   content: url("./Images/settingBlack.png");
+   height: 25px;
+}
+
+#imgLogout {
+    height: 30px;
+    position: relative;
+    left: 50px;
+}
+
+
+.divBlockOne{
+    padding: 0.5px;
+    padding-left: 20px;
+    border-radius: 10px 10px 10px 10px;
+    /* width: 220px; */
+     width: 190px;
+    /* width: 165px; */
+    position: relative;
+    /* left: 20px; */
+    left: 10px;
+    /* height: 65px; */
+    height: 50px;
+}
+
+.divBlockOne:hover{
+    background-color: white;
+    color: black;
+}
+
+
+#openClose {
+    padding: 10px;
+    background-color: black;
+    width: 30px;
+    /* max-width: 30px; */
+    color: white;
+    line-height: 60px;
+    animation: closeWidth 0.1s ease;
+    /* transition: 1.3s; */
+}
+
+ @keyframes closeWidth {
+      from {
+        width: 230px;
+        height: 100%;
+        bottom: 100%;
+      }
+      to {
+        width:30px;
+        height: 100%;
+        bottom: 100%;
+      }
+    }
+
+
+#imgSearchIcon2 {
+    height: 20px;
+}
+
+#imgSearchIcon2:hover{
+    background-color: white;
+    color: black;
+   content: url("./Images/blacksearch.png");
+   height: 25px;
+
+}
+
+
+#menuBar2 {
+    position: relative;
+    background: none;
+     border: none;
+}
+
+#imgMenuBar2 {
+    height: 25px;
+}
+
+#imgMenuBar2:hover {
+ background-color: white;
+    color: black;
+   content: url("./Images/menuBarBlack.png");
+   height: 25px;
+}
+
+#imgDashBoard2 {
+    height: 20px;
+}
+#imgDashBoard2:hover {
+    background-color: white;
+    color: black;
+   content: url("./Images/dashBlack.png");
+   height: 20px;
+}
+#imgUser2 {
+    height: 25px;
+}
+#imgUser2:hover {
+   background-color: white;
+   color: black;
+   content: url("./Images/userBlack.jpg");
+   height: 25px;
+}
+
+#imgMessage2 {
+    height: 25px;
+}
+
+#imgMessage2:hover {
+    background-color: white;
+    color: black;
+   content: url("./Images/messageBlack.png");
+   height: 25px;
+}
+
+
+#imgAnalytics2 {
+    height: 20px;
+}
+
+#imgAnalytics2:hover {
+   background-color: white;
+    color: black;
+   content: url("./Images/pieChartBlack.png");
+   height: 25px;
+}
+
+#imgOrder2 {
+    height: 20px;
+}
+
+#imgOrder2:hover {
+   background-color: white;
+    color: black;
+   content: url("./Images/cartBlack.jpg");
+   height: 25px;
+}
+
+#imgSaved2 {
+    height: 20px;
+}
+
+#imgSaved2:hover {
+    background-color: white;
+    color: black;
+   content: url("./Images/savedBlack.png");
+   height: 20px;
+}
+
+#imgSetting2 {
+    height: 20px;
+}
+
+#imgSetting2:hover {
+    background-color: white;
+    color: black;
+   content: url("./Images/settingBlack.png");
+   height: 25px;
+}
+
+#search-input2 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 75px;
+    left: 45px;
+    /*  box-shadow: 86px 68px 155px 20px rgba(0, 0, 0, 0.75); */
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input3 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    /* top: 95px; */
+    top: 140px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input4 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 200px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input5 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 255px;
+    left: 45px;
+   box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input6 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 320px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input7 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 380px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input8 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 440px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input9 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 500px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input10 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 680px;
+    left: 45px;
+   box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input92 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 560px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+#search-input93 {
+    padding: 5px;
+    border: none;
+    color: black;
+    padding-left: 0px;
+    border: 2px solid white;
+    position: absolute;
+    top: 615px;
+    left: 45px;
+    box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    border-radius: 5px 5px 5px 5px;
+    width: 100px;
+}
+
+
+#imgLogout2{
+height: 20px;
+}
+#imgLogout2:hover{
+ background-color: white;
+    color: black;
+   content: url("./Images/logoutBlack.png");
+   height: 25px;
+}
+.labels{
+    position: relative;
+    /* left: 50px; */
+    /* top: 100px; */
+    top: -6px;
+    left: 20px;
+}
+#divDash{
+    position: absolute;
+    top: 10px;
+    left: 300px;
+}
+
+#logoutLaabel{
+    /* left: 2px; */
+    left: 43px;
+    font-size: 25px;
+}
+
+#buttonWidget{
+  padding: 15px;  
+  background-color: rgba(221, 210, 210, 0.856);
+  border-radius: 8px;
+  border-width: 0;
+  color: white;
+}
+
+#divWidget{
+    position: relative;
+    /* left: 40px; */
+    left: 30px;
+}
+
+#divLogout{
+    width: 230px;
+    background-color: rgb(52, 52, 53);
+}
+
+/* CSS */
+/* button {
+  background-color: rgba(51, 51, 51, 0.05);
+  border-radius: 8px;
+  border-width: 0;
+  color: #333333;
+  cursor: pointer;
+  display: inline-block;
+  font-family: "Haas Grot Text R Web", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 10px 12px;
+  text-align: center;
+  transition: all 200ms;
+  vertical-align: baseline;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+} */
+
+#anotherDiv{
+    height: 771.5px;
+    /* width: 1414.5px; */
+    width: 99.8%;
+    /* background-color: rgb(224, 250, 250); */
+    /* border: 1px solid black; */
+}
+
+/* #checkOne{
+    position: relative;
+    left: 185px;
+} */
+
+.insideDivs{
+        height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 50px;
+    top: 50px;
+    border: 1px solid lightgray;
+      box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+}
+
+#insideDivOne{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+
+#insideDivTwo{
+     height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 600px;
+    top: -150px;
+}
+
+#insideDivThree{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 1150px;
+    top: -350px;
+}
+
+#insideDivFour{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 1150px;
+    top: -200px;
+}
+
+#insideDivFive{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 600px;
+    top: -400px;
+}
+
+#insideDivSix{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    position: relative;
+    left: 50px;
+    top: -600px;
+}
+
+.checks{
+        position: relative;
+    left: 185px;
+}
+#crossButton{
+      position: relative;
+    /* left: 1392px;  */
+    left: 98.5%;
+    padding: 8px;   
+    border: none;
+    background-color: rgb(191, 165, 216);
+}
+
+#crossButton:hover{
+    background-color: rgb(151, 101, 199);
+    color: white;
+}
+
+#checkButtons{
+    position: relative;
+    top: -530px;
+}
+
+#cancelButton{
+     position: relative; 
+    left: 900px;
+     padding: 8px;   
+    border: none;
+    background-color: rgb(191, 165, 216);
+}
+
+#cancelButton:hover{
+    background-color: rgb(151, 101, 199);
+    color: white;
+}
+
+#addButton{
+       position: relative; 
+    left: 650px;
+     padding: 8px;   
+    border: none;
+    background-color: rgb(191, 165, 216);
+}
+
+#addButton:hover{
+    background-color: rgb(151, 101, 199);
+    color: white;
+}
+
+#viewButton{
+       position: relative; 
+    left: 400px;
+     padding: 8px;   
+    border: none;
+    background-color: rgb(191, 165, 216);
+}
+
+#viewButton:hover{
+    background-color: rgb(151, 101, 199);
+    color: white;
+}
+
+#viewModel{
+    /* width: 1415px; */
+    width: 99.8%;
+    height: 770px;
+    /* height: 100%; */
+    /* background-color: linen; */
+}
+
+.viewDivButtons{
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2),
+                0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border: none;
+    background-color: rgb(156, 99, 149);
+    padding: 5px;
+    
+}
+
+.viewDivButtons:hover{
+    color: white;
+}
+
+#viewCrossButton{
+    position: relative;
+    /* left: 1220px; */
+    /* left: 95.8%; */
+    left: 86.5%;
+}
+
+#viewDeleteButton{
+    position: relative;
+    left: 600px;
+}
+
+#viewModifyButton{
+    position: relative;
+    left: 400px;
+}
+
+#viewQueryButton{
+    position: relative;
+    left: 200px;    
+}
+
+#viewAddButton{
+    position: relative;
+    left: 10px;      
+}
+
+#viewPreviousButton{
+   position: relative;
+   left: 400px;
+   top: 700px;
+}
+
+#viewNextButton{
+   position: relative;
+   left: 500px;
+   top: 700px;
+}
+
+#divAppend{
+    width: 20px;
+     position: relative;
+    top: 300px;
+    left: 500px;
+    font-size: 40px;
+}
+
+/* #headAppend{
+    position: relative;
+    top: 300px;
+    left: 450px;
+    font-size: 50px;
+} */
